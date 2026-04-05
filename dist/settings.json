@@ -1,0 +1,10 @@
+{
+  "interbal_p": 50,
+  "interbal_1234": 130,
+  "state": {
+    "b": false,
+    "a": false,
+    "p": true,
+    "1234": true
+  }
+}
